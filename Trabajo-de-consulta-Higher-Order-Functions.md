@@ -121,6 +121,7 @@ valorAbsoluto(0.785398,integrar(funcion7,1,0))
 
 Resultado
 
+
 ![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/0135c929-add6-480f-9260-7fe8e989baab)
 
 
