@@ -44,7 +44,7 @@ Recibe 3 parámetros:
 
 ![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/456856ed-7328-46d2-8d6a-ba68b61dc48d)
 
-val funcion1 = (x:Double)=> (-x*x)+(8*x)-12
+val funcion1 = (x:Double)=> (-x * x)+(8 * x)-12
 
 
 val funcion2 = (x:Double)=>3*(x*x)
