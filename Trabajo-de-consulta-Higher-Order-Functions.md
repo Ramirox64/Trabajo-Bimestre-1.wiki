@@ -1,0 +1,36 @@
+Descripción:
+Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
+método estable lo siguiente:
+
+![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/e5d7c420-060d-42a7-9b3c-46673f0bca65)
+
+En donde:
+
+![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/aaa95ffa-8963-452d-ae9b-09960afb33ca)
+
+Un ejemplo de aproximación es el siguiente:
+
+![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/a21cce62-93f1-45ef-930a-dd6ac2f5907f)
+
+Utilizando los conceptos expuestos anteriormente debe:
+1. Crear una función con nombre (integracion) que use el método de Simpson para
+calcular el valor aproximado de cualquier función f(x) . Se recomienda analizar lo
+siguiente:
+1. El tipo de dato que devolverá la función integracion
+2. ¿Cuáles son los parámetros que recibe la función?
+2. Aproxima el valor de las siguientes integrales definidas usando la función
+integracion creada en el paso 1.
+
+![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/456856ed-7328-46d2-8d6a-ba68b61dc48d)
+
+Calcula el error que se presenta en cada aproximación. El error es igual al valor
+absoluto de la resta entre el valor esperado y el valor obtenido, así:
+
+![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/a68b20c3-9029-4993-9484-851044f36881)
+
+Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+
+
+
+
+
