@@ -27,7 +27,7 @@ def integrar(f:Double => Double, a:Double, b:Double):Double = {
 
 **1. El tipo de dato que devolverá la función integración**
 
-La función devolverá un valor de tipo Double
+La función devolverá una función de tipo Double que devuelve un Double
 
 **2. ¿Cuáles son los parámetros que recibe la función?**
 
