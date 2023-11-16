@@ -77,6 +77,48 @@ val valorAbsoluto = (valorEsperado : Double, valorObtenido : Double) => valorEsp
 
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
+//1
+
+integrar(funcion1,5,3)
+
+valorAbsoluto(7.33,integrar(funcion1,5,3))
+
+//2
+
+integrar(funcion2,2,0)
+
+valorAbsoluto(8,integrar(funcion2,2,0))
+
+//3
+
+integrar(funcion3,1,-1)
+
+valorAbsoluto(3.333,integrar(funcion3,1,-1))
+
+//4
+
+integrar(funcion4,2,1)
+
+valorAbsoluto(1.09861,integrar(funcion4,2,1))
+
+//5
+
+integrar(funcion5,1,0)
+
+valorAbsoluto(1.71828,integrar(funcion5,1,0))
+
+//6
+
+integrar(funcion6,3,2)
+
+valorAbsoluto(0.8228427,integrar(funcion6,3,2))
+
+//7
+
+integrar(funcion7,1,0)
+
+valorAbsoluto(0.785398,integrar(funcion7,1,0))
+
 
 
 
