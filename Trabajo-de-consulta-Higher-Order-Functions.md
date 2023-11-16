@@ -17,12 +17,16 @@ Utilizando los conceptos expuestos anteriormente debe:
 calcular el valor aproximado de cualquier función f(x) . Se recomienda analizar lo
 siguiente:
 1. El tipo de dato que devolverá la función integración
+
 La función devolverá un valor de tipo Double
+
 2. ¿Cuáles son los parámetros que recibe la función?
+
 Recibe 3 parámetros:
 -Una función f que toma un valor x y devolverá la función que quiera integrar.
 -Un valor "a" que representa el limite inferior de la integral.
 -Un valor "b" que representan el limite superior de la integral.
+
 2. Aproxima el valor de las siguientes integrales definidas usando la función
 integracion creada en el paso 1.
 
