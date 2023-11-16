@@ -71,6 +71,10 @@ absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 ![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/a68b20c3-9029-4993-9484-851044f36881)
 
+
+val valorAbsoluto = (valorEsperado : Double, valorObtenido : Double) => valorEsperado - math.abs(valorObtenido)
+
+
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
 
