@@ -13,6 +13,7 @@ Un ejemplo de aproximación es el siguiente:
 ![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/a21cce62-93f1-45ef-930a-dd6ac2f5907f)
 
 Utilizando los conceptos expuestos anteriormente debe:
+
 **1. Crear una función con nombre (integración) que use el método de Simpson para**
 **calcular el valor aproximado de cualquier función f(x).**
 
