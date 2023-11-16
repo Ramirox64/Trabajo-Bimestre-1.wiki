@@ -44,25 +44,25 @@ Recibe 3 parámetros:
 
 ![image](https://github.com/Ramirox64/Trabajo-Bimestre-1/assets/50385725/456856ed-7328-46d2-8d6a-ba68b61dc48d)
 
-val funcion1 = (x:Double)=> (-x * x)+(8 * x)-12
+val funcion1 = (x : Double) => (-x * x)+(8 * x)-12
 
 
-val funcion2 = (x:Double)=>3*(x*x)
+val funcion2 = (x : Double) => 3 * (x * x)
 
 
-val funcion3 = (x:Double)=> x + (2 * x*(math.pow(x,2)))  - (math.pow(x,3)) + 5 * (math.pow(x,4))
+val funcion3 = (x : Double) => x + (2 * x*(math.pow(x,2)))  - (math.pow(x,3)) + 5 * (math.pow(x,4))
 
 
-val funcion4 = (x:Double)=>((2*x)+1)/(math.pow(x,2)+x)
+val funcion4 = (x : Double) => ((2 * x) + 1) / (math.pow(x,2) + x)
 
 
-val funcion5 = (x: Double) => math.exp(x)
+val funcion5 = (x : Double) => math.exp(x)
 
 
 val funcion6 = (x: Double) => 1 / math.sqrt(x-1)
 
 
-val funcion7 = (x:Double)=>1/(1+math.pow(x,2))
+val funcion7 = (x : Double) => 1 / (1 + math.pow(x,2))
 
 
 
