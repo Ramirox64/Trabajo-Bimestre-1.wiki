@@ -46,17 +46,24 @@ Recibe 3 parámetros:
 
 val funcion1 = (x:Double)=> (-x*x)+(8*x)-12
 
+
 val funcion2 = (x:Double)=>3*(x*x)
+
 
 val funcion3 = (x:Double)=> x + (2 * x*(math.pow(x,2)))  - (math.pow(x,3)) + 5 * (math.pow(x,4))
 
+
 val funcion4 = (x:Double)=>((2*x)+1)/(math.pow(x,2)+x)
+
 
 val funcion5 = (x: Double) => math.exp(x)
 
+
 val funcion6 = (x: Double) => 1 / math.sqrt(x-1)
 
+
 val funcion7 = (x:Double)=>1/(1+math.pow(x,2))
+
 
 
 Calcula el error que se presenta en cada aproximación. El error es igual al valor
